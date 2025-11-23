@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoBrief - Resources</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="resources">
+  <header class="navbar">
+    <div class="nav-logo">EcoBrief</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="issues.html">Issues</a>
+      <a href="resources.html" class="active">Resources</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>자료 모음 (Resources)</h1>
+      <p class="section-description">
+        환경·에너지 이슈를 공부하면서 참고하고 싶은 링크나 메모를
+        간단히 추가해 둘 수 있는 페이지입니다. 이 기능은 예시용으로,
+        새로고침하면 초기화됩니다.
+      </p>
+
+      <form id="resourceForm" class="resource-form">
+        <div class="form-group">
+          <label for="resourceTitle">제목</label>
+          <input type="text" id="resourceTitle" required placeholder="예: IPCC 6차 평가보고서 요약">
+        </div>
+        <div class="form-group">
+          <label for="resourceLink">링크 (선택)</label>
+          <input type="url" id="resourceLink" placeholder="예: https://example.com">
+        </div>
+        <div class="form-group">
+          <label for="resourceNote">메모 (선택)</label>
+          <textarea id="resourceNote" rows="2" placeholder="간단한 요약이나 기억하고 싶은 포인트를 적어보세요."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">자료 추가</button>
+      </form>
+
+      <h2 class="section-subtitle">추가된 자료 목록</h2>
+      <ul id="resourceList" class="resource-list">
+        <!-- JS로 항목이 추가됩니다 -->
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>기본 추천 자료 (예시)</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>IPCC Assessment Reports</h3>
+          <p class="card-body">
+            기후변화 과학적 근거와 영향을 정리한 IPCC 평가보고서 시리즈.
+            온실가스 감축과 적응 전략에 대한 핵심 자료입니다.
+          </p>
+        </article>
+        <article class="card">
+          <h3>국가 온실가스 인벤토리 보고서</h3>
+          <p class="card-body">
+            국가별 배출 현황과 부문별 통계를 제공하는 공식 보고서로,
+            정책 분석 및 연구에 활용됩니다.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 EcoBrief. All rights reserved.</p>
+  </footer>
+</body>
+</html>

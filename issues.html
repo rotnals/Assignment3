@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoBrief - Issues</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="issues">
+  <header class="navbar">
+    <div class="nav-logo">EcoBrief</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="issues.html" class="active">Issues</a>
+      <a href="resources.html">Resources</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>환경·에너지 이슈 목록</h1>
+      <p class="section-description">
+        카테고리(정책, 기술, 시장, 국내, 국제 등)에 따라 주요 이슈를
+        확인할 수 있습니다. 상단의 필터를 사용해 원하는 이슈만 골라보세요.
+      </p>
+
+      <div class="filter-bar">
+        <label for="categoryFilter">카테고리 필터:</label>
+        <select id="categoryFilter">
+          <option value="all">전체</option>
+          <option value="policy">정책</option>
+          <option value="technology">기술</option>
+          <option value="market">시장</option>
+          <option value="domestic">국내</option>
+          <option value="global">국제</option>
+        </select>
+      </div>
+
+      <div class="card-grid" id="issuesContainer">
+
+        <article class="card issue-card" data-category="policy domestic">
+          <div class="card-header">
+            <h3>국가 탄소중립 로드맵 개편 발표</h3>
+            <span class="badge badge-policy">정책</span>
+            <span class="badge badge-domestic">국내</span>
+          </div>
+          <p class="card-date">2025-11-10</p>
+          <p class="card-body">
+            2050 탄소중립 목표를 달성하기 위해 중간 감축 목표 및 부문별 전략이 개편되었으며,
+            산업·발전·수송 등 주요 부문에서 추가 감축 노력이 요구되고 있습니다.
+          </p>
+        </article>
+
+        <article class="card issue-card" data-category="technology global">
+          <div class="card-header">
+            <h3>차세대 고체 전지 기술 상용화 논의</h3>
+            <span class="badge badge-technology">기술</span>
+            <span class="badge badge-global">국제</span>
+          </div>
+          <p class="card-date">2025-10-30</p>
+          <p class="card-body">
+            고체 전해질을 사용하는 차세대 전지 기술이 시제품 단계를 넘어 상용화를 앞두고 있으며,
+            전기차와 에너지저장장치(ESS) 시장에서의 파급 효과가 예상됩니다.
+          </p>
+        </article>
+
+        <article class="card issue-card" data-category="market domestic">
+          <div class="card-header">
+            <h3>재생에너지 전력거래 시장 확대</h3>
+            <span class="badge badge-market">시장</span>
+            <span class="badge badge-domestic">국내</span>
+          </div>
+          <p class="card-date">2025-10-15</p>
+          <p class="card-body">
+            RE100 이니셔티브와 함께 기업 간 재생에너지 전력구매 계약(PPA)이 증가하면서,
+            전력거래 구조에 변화가 나타나고 있습니다.
+          </p>
+        </article>
+
+        <article class="card issue-card" data-category="policy global">
+          <div class="card-header">
+            <h3>탄소국경조정제도(CBAM) 전면 시행</h3>
+            <span class="badge badge-policy">정책</span>
+            <span class="badge badge-global">국제</span>
+          </div>
+          <p class="card-date">2025-09-01</p>
+          <p class="card-body">
+            EU를 중심으로 탄소국경조정제도가 본격 시행되면서, 수출 기업의 탄소배출 관리와
+            공급망 전반의 탄소 발자국 관리가 중요해지고 있습니다.
+          </p>
+        </article>
+
+        <article class="card issue-card" data-category="technology domestic">
+          <div class="card-header">
+            <h3>도시형 소규모 태양광+ESS 시범사업</h3>
+            <span class="badge badge-technology">기술</span>
+            <span class="badge badge-domestic">국내</span>
+          </div>
+          <p class="card-date">2025-08-20</p>
+          <p class="card-body">
+            도심 건물 옥상 태양광과 소형 ESS를 결합한 분산형 전원 모델이 시범 운영되며,
+            전력계통 안정화와 전기요금 절감 효과가 평가되고 있습니다.
+          </p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 EcoBrief. All rights reserved.</p>
+  </footer>
+</body>
+</html>
